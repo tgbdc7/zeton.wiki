@@ -3,4 +3,4 @@ Welcome to the zeton wiki!
 
 
 Konwencja nazewnictwa branchy:
-– zaczynamy od nr issue. Pomijając wyraz iss np. **39/user_registration**.
+– zaczynamy od nr issue. Pomijając wyraz iss np. **39/user_registration**
