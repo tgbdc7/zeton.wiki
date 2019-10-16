@@ -11,5 +11,5 @@ Konwencja nazewnictwa branchy:
 ***
 ### Procedura wprowadzania Bugs:
 
-1. Bugs wprowadzamy jako issues i dodajemy label 'bug'
-2. Następnie wchodzimy na zakładkę 'Projects' i dodajemy do board'a bug zgodnie z jego priorytetem.
+1. Bugs wprowadzamy jako issues i dodajemy label **bug**
+2. Następnie wchodzimy na zakładkę **Projects** i dodajemy do board'a bug zgodnie z jego priorytetem.
