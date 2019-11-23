@@ -17,4 +17,4 @@ Konwencja nazewnictwa branchy:
 ***
 ### Konwencja nazywania branchy w celu deploy w CI/CD:
 
-np.: Bartłomiej Janiszewski -> 39/nazwa_brancha_bjan **deploy na** -> zeton-bjan.herokuapp.com 
+np.: Bartłomiej Janiszewski -> 39/nazwa_brancha**_bjan** deploy na -> zeton-**bjan**.herokuapp.com 
