@@ -13,3 +13,8 @@ Konwencja nazewnictwa branchy:
 
 1. Bugs wprowadzamy jako issues i dodajemy label `bug`
 2. Następnie wchodzimy na zakładkę `Projects` i dodajemy do board'a bug zgodnie z jego priorytetem.
+
+***
+### Konwencja nazywania branchy w celu deploy w CI/CD:
+
+np.: Bartłomiej Janiszewski -> 39/nazwa_brancha_bjan **deploy na** -> zeton-bjan.herokuapp.com 
